@@ -1,0 +1,51 @@
+[
+  {
+    "code": "en",
+    "name": "English",
+    "nativeName": "English",
+    "speechCode": "en-IN",
+    "supported": true
+  },
+  {
+    "code": "te",
+    "name": "Telugu",
+    "nativeName": "తెలుగు",
+    "speechCode": "te-IN",
+    "supported": true
+  },
+  {
+    "code": "hi",
+    "name": "Hindi",
+    "nativeName": "हिन्दी",
+    "speechCode": "hi-IN",
+    "supported": true
+  },
+  {
+    "code": "ta",
+    "name": "Tamil",
+    "nativeName": "தமிழ்",
+    "speechCode": "ta-IN",
+    "supported": true
+  },
+  {
+    "code": "kn",
+    "name": "Kannada",
+    "nativeName": "ಕನ್ನಡ",
+    "speechCode": "kn-IN",
+    "supported": true
+  },
+  {
+    "code": "mr",
+    "name": "Marathi",
+    "nativeName": "मराठी",
+    "speechCode": "mr-IN",
+    "supported": true
+  },
+  {
+    "code": "or",
+    "name": "Odia",
+    "nativeName": "ଓଡ଼ିଆ",
+    "speechCode": "or-IN",
+    "supported": true
+  }
+]

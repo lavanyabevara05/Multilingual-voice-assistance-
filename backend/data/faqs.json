@@ -1,0 +1,62 @@
+[
+  {
+    "id": "demo-faq-1",
+    "category": "facilities",
+    "language": "en",
+    "question": "Where can pilgrims find drinking water?",
+    "answer": "DEMO DATA: Sample placeholder — Drinking water stations are planned near major pilgrim corridors and ghat entry points. Official 2027 water kiosk maps will be added once verified by festival authorities.",
+    "keywords": ["water", "drinking", "thirsty", "kiosk", "bottle", "tap"],
+    "verified": false,
+    "isDemoData": true
+  },
+  {
+    "id": "demo-faq-2",
+    "category": "facilities",
+    "language": "en",
+    "question": "Where are public toilets and sanitation facilities located?",
+    "answer": "DEMO DATA: Sample placeholder — Temporary sanitation blocks and changing rooms are planned along ghat zones and holding areas. Exact 2027 block locations await official confirmation.",
+    "keywords": ["toilet", "toilets", "washroom", "restroom", "bathroom", "sanitation"],
+    "verified": false,
+    "isDemoData": true
+  },
+  {
+    "id": "demo-faq-3",
+    "category": "ghats",
+    "language": "en",
+    "question": "Which ghats are open for Pushkaralu bathing?",
+    "answer": "DEMO DATA: Sample placeholder — Official 2027 ghat lists, crowd status, and bathing schedules have not yet been published. Please check official district notifications closer to the event.",
+    "keywords": ["ghat", "ghats", "bath", "bathing", "snanam", "river", "godavari"],
+    "verified": false,
+    "isDemoData": true
+  },
+  {
+    "id": "demo-faq-4",
+    "category": "transport",
+    "language": "en",
+    "question": "How do pilgrims reach ghats and parking zones?",
+    "answer": "DEMO DATA: Sample placeholder — Shuttle buses and designated outer parking zones are typically arranged during Pushkaralu. Confirmed 2027 traffic routes and shuttle schedules will be updated from official sources.",
+    "keywords": ["bus", "train", "transport", "parking", "vehicle", "shuttle", "reach", "travel"],
+    "verified": false,
+    "isDemoData": true
+  },
+  {
+    "id": "demo-faq-5",
+    "category": "medical",
+    "language": "en",
+    "question": "Are first aid and medical camps available?",
+    "answer": "DEMO DATA: Sample placeholder — Medical aid posts and ambulance points are planned across major pilgrim sectors. Verified 2027 medical camp locations and emergency numbers will be populated from official health advisories.",
+    "keywords": ["medical", "doctor", "hospital", "first aid", "ambulance", "health", "sick", "clinic"],
+    "verified": false,
+    "isDemoData": true
+  },
+  {
+    "id": "demo-faq-6",
+    "category": "facilities",
+    "language": "en",
+    "question": "Where can pilgrims get food or annadanam?",
+    "answer": "DEMO DATA: Sample placeholder — Authorized food distribution and annadanam counters will be listed once verified by the 2027 organizing committee.",
+    "keywords": ["food", "annadanam", "meal", "eat", "prasad", "canteen"],
+    "verified": false,
+    "isDemoData": true
+  }
+]

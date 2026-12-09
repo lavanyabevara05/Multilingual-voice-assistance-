@@ -1,0 +1,30 @@
+[
+  {
+    "id": "demo-emg-1",
+    "service": "Festival Control Room",
+    "contactPlaceholder": "TBD — Pending Official 2027 Verification",
+    "status": "DEMO DATA",
+    "notes": "Placeholder entry. Will be updated strictly from official Godavari Pushkaralu 2027 government bulletins."
+  },
+  {
+    "id": "demo-emg-2",
+    "service": "Medical & Ambulance Support",
+    "contactPlaceholder": "TBD — Pending Official 2027 Verification",
+    "status": "DEMO DATA",
+    "notes": "Placeholder entry. Do not rely on demo entries for real emergencies."
+  },
+  {
+    "id": "demo-emg-3",
+    "service": "Police & Crowd Assistance Desk",
+    "contactPlaceholder": "TBD — Pending Official 2027 Verification",
+    "status": "DEMO DATA",
+    "notes": "Placeholder entry for missing person and safety desk information."
+  },
+  {
+    "id": "demo-emg-4",
+    "service": "River Safety & Rescue Team",
+    "contactPlaceholder": "TBD — Pending Official 2027 Verification",
+    "status": "DEMO DATA",
+    "notes": "Placeholder entry awaiting verified 2027 ghat-level rescue dispatch details."
+  }
+]
