@@ -1,10 +1,17 @@
 import { Router } from 'express';
-import { handleGetFaqs, handleCreateFaq } from '../controllers/faqController.js';
-import { requireAuthPlaceholder } from '../middleware/authMiddleware.js';
+import {
+  handleGetFaqs,
+  handleCreateFaq,
+  handleUpdateFaq,
+  handleDeleteFaq,
+} from '../controllers/faqController.js';
+import { authenticateJwt, requireRole } from '../middleware/authMiddleware.js';
 
 const router = Router();
 
 router.get('/', handleGetFaqs);
-router.post('/', requireAuthPlaceholder, handleCreateFaq);
+router.post('/', authenticateJwt, requireRole('admin'), handleCreateFaq);
+router.patch('/:id', authenticateJwt, requireRole('admin'), handleUpdateFaq);
+router.delete('/:id', authenticateJwt, requireRole('admin'), handleDeleteFaq);
 
 export default router;
