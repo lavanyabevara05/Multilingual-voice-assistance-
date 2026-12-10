@@ -1,3 +1,150 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: theme('fontFamily.sans');
+  }
+
+  body {
+    @apply overflow-x-hidden bg-cream-50 text-stone-900 antialiased;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    @apply outline-2 outline-offset-2 outline-saffron-600;
+  }
+}
+
+@layer components {
+  .page-container {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .card-clean {
+    @apply rounded-2xl border border-sandstone-200 bg-white shadow-card transition-all duration-200 hover:shadow-soft;
+  }
+
+  .card-surface {
+    @apply rounded-3xl border border-sandstone-200 bg-white shadow-card;
+  }
+
+  .btn-teal {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-deepteal-700 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all hover:bg-deepteal-800 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-deepteal-700 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all hover:bg-deepteal-800 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-saffron {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-saffron-600 to-amber-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all hover:from-saffron-700 hover:to-amber-700 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-river {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-godavari-700 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all hover:bg-godavari-800 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-sandstone-300 bg-white px-5 py-2.5 text-sm font-semibold text-stone-800 transition-colors hover:bg-sandstone-50;
+  }
+
+  .input-clean {
+    @apply w-full rounded-xl border border-sandstone-300 bg-white px-3.5 py-2.5 text-sm text-stone-900 placeholder:text-stone-400 focus:border-deepteal-700 focus:outline-none focus:ring-2 focus:ring-deepteal-700/15;
+  }
+
+  .input-field {
+    @apply w-full rounded-xl border border-sandstone-300 bg-white px-4 py-2.5 text-sm text-stone-900 placeholder:text-stone-400 focus:border-deepteal-700 focus:outline-none focus:ring-2 focus:ring-deepteal-700/15;
+  }
+
+  .festival-pattern {
+    background-color: #fffdf9;
+    background-image: radial-gradient(rgba(217, 119, 6, 0.08) 1px, transparent 1px),
+      radial-gradient(rgba(15, 118, 110, 0.06) 1px, transparent 1px);
+    background-size: 28px 28px;
+    background-position: 0 0, 14px 14px;
+  }
+}
+
+@keyframes voiceWave {
+  0%, 100% {
+    transform: scaleY(0.35);
+    opacity: 0.65;
+  }
+  50% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+@keyframes typingBounce {
+  0%, 80%, 100% {
+    transform: translateY(0);
+    opacity: 0.45;
+  }
+  40% {
+    transform: translateY(-4px);
+    opacity: 1;
+  }
+}
+
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.75;
+  }
+  70% {
+    transform: scale(1.25);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.3);
+    opacity: 0;
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-voice-bar {
+  transform-origin: center;
+  animation: voiceWave 1.1s ease-in-out infinite;
+}
+
+.animate-typing-dot {
+  animation: typingBounce 1.2s ease-in-out infinite;
+}
+
+.animate-float-gentle {
+  animation: floatGentle 3.4s ease-in-out infinite;
+}
+
+.animate-pulse-ring {
+  animation: pulseRing 1.6s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.28s ease-out both;
+}

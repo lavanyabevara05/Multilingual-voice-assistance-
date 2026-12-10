@@ -1,19 +1,29 @@
-import { useState } from 'react';
-import { Send } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
+import { Send, Sparkles, MessageCircleQuestion } from 'lucide-react';
 import ChatMessage from './ChatMessage';
 import VoiceRecorder from './VoiceRecorder';
 import LoadingIndicator from './LoadingIndicator';
+import LanguageSelector from './LanguageSelector';
 import { useLanguage } from '../hooks/useLanguage';
 
-const SAMPLE_PROMPTS = [
-  'Where is drinking water available?',
-  'Are medical aid stations open?',
-  'How do I find ghat parking?',
+const SUGGESTED_QUESTIONS = [
+  'Where can I find medical assistance?',
+  'How do I reach the bathing ghats?',
+  'Where can I find accommodation?',
+  'What emergency services are available?',
+  'How can I get assistance in Telugu?',
 ];
 
 export default function ChatWindow({ messages, isLoading, onSendMessage, onEscalate }) {
   const [input, setInput] = useState('');
   const { language, languageMeta } = useLanguage();
+  const scrollRef = useRef(null);
+
+  useEffect(() => {
+    if (scrollRef.current) {
+      scrollRef.current.scrollTop = scrollRef.current.scrollHeight;
+    }
+  }, [messages, isLoading]);
 
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -28,22 +38,39 @@ export default function ChatWindow({ messages, isLoading, onSendMessage, onEscal
   };
 
   return (
-    <div className="flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 shadow-sm">
-      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-white px-4 py-3">
-        <div>
-          <h2 className="text-sm font-semibold text-slate-900">Pilgrim Help Assistant</h2>
-          <p className="text-xs text-slate-500">
-            Active language: {languageMeta.nativeName} ({languageMeta.name})
-          </p>
+    <div className="card-surface overflow-hidden border-sandstone-200 shadow-soft">
+      {/* Assistant top bar */}
+      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-sandstone-200 bg-gradient-to-r from-deepteal-800 via-godavari-800 to-godavari-900 px-5 py-4 text-white">
+        <div className="flex items-center gap-3">
+          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-white/15 text-saffron-400 ring-1 ring-white/20">
+            <Sparkles className="h-5 w-5" />
+          </div>
+          <div>
+            <h2 className="text-base font-bold text-white">Pushkara Sahayak AI</h2>
+            <p className="text-xs text-deepteal-100">
+              Active language: <span className="font-semibold text-white">{languageMeta.nativeName}</span> ({languageMeta.name})
+            </p>
+          </div>
         </div>
-        <div className="flex flex-wrap gap-1.5">
-          {SAMPLE_PROMPTS.map((prompt) => (
+        <div className="text-slate-900">
+          <LanguageSelector compact />
+        </div>
+      </div>
+
+      {/* Suggested quick prompts */}
+      <div className="border-b border-sandstone-200/80 bg-cream-50 px-5 py-3.5">
+        <div className="mb-2 flex items-center gap-1.5 text-xs font-semibold text-slate-600">
+          <MessageCircleQuestion className="h-3.5 w-3.5 text-saffron-600" />
+          <span>Suggested questions for pilgrims:</span>
+        </div>
+        <div className="flex flex-wrap gap-2">
+          {SUGGESTED_QUESTIONS.map((prompt) => (
             <button
               key={prompt}
               type="button"
               onClick={() => onSendMessage(prompt)}
               disabled={isLoading}
-              className="rounded-full border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs text-slate-700 hover:bg-godavari-50 hover:text-godavari-700 disabled:opacity-50"
+              className="rounded-full border border-sandstone-200 bg-white px-3.5 py-1.5 text-xs font-medium text-slate-700 shadow-sm transition-all hover:border-deepteal-300 hover:bg-deepteal-50 hover:text-deepteal-800 disabled:opacity-50"
             >
               {prompt}
             </button>
@@ -51,7 +78,11 @@ export default function ChatWindow({ messages, isLoading, onSendMessage, onEscal
         </div>
       </div>
 
-      <div className="flex min-h-[340px] max-h-[460px] flex-col gap-4 overflow-y-auto p-4">
+      {/* Message stream */}
+      <div
+        ref={scrollRef}
+        className="flex min-h-[380px] max-h-[500px] flex-col gap-5 overflow-y-auto bg-gradient-to-b from-cream-50/60 to-white p-4 sm:p-6"
+      >
         {messages.map((msg) => (
           <ChatMessage key={msg.id} message={msg} onEscalate={onEscalate} />
         ))}
@@ -62,30 +93,37 @@ export default function ChatWindow({ messages, isLoading, onSendMessage, onEscal
         )}
       </div>
 
+      {/* Input composer */}
       <form
         onSubmit={handleSubmit}
-        className="flex flex-col gap-2 border-t border-slate-200 bg-white p-3 sm:flex-row sm:items-center"
+        className="flex flex-col gap-3 border-t border-sandstone-200 bg-white p-4 sm:flex-row sm:items-center"
       >
         <VoiceRecorder
           language={language}
           onTranscript={handleTranscript}
           disabled={isLoading}
         />
-        <input
-          type="text"
-          value={input}
-          onChange={(e) => setInput(e.target.value)}
-          placeholder="Ask about ghats, water, toilets, transport, or medical aid..."
-          className="flex-1 rounded-lg border border-slate-300 px-3.5 py-2 text-sm text-slate-900 focus:border-godavari-600 focus:outline-none"
-        />
-        <button
-          type="submit"
-          disabled={isLoading || !input.trim()}
-          className="inline-flex items-center justify-center gap-1.5 rounded-lg bg-godavari-700 px-4 py-2 text-sm font-semibold text-white hover:bg-godavari-900 disabled:opacity-50"
-        >
-          <Send className="h-4 w-4" />
-          Send
-        </button>
+        <div className="flex flex-1 items-center gap-2">
+          <label htmlFor="pilgrim-chat-input" className="sr-only">
+            Type your pilgrim question
+          </label>
+          <input
+            id="pilgrim-chat-input"
+            type="text"
+            value={input}
+            onChange={(e) => setInput(e.target.value)}
+            placeholder="Ask in simple words about ghats, water, medical aid, transport..."
+            className="input-field py-3 text-[15px]"
+          />
+          <button
+            type="submit"
+            disabled={isLoading || !input.trim()}
+            className="btn-primary shrink-0 px-5 py-3"
+          >
+            <Send className="h-4 w-4" />
+            <span className="hidden sm:inline">Send</span>
+          </button>
+        </div>
       </form>
     </div>
   );
