@@ -10,7 +10,7 @@ Please follow this workflow so all five team members can collaborate cleanly wit
 - `feature/backend` — Backend core, MongoDB models, controllers, routes (Owner: **Hajarabee**)
 - `feature/voice-ai` — AI, speech recognition, translation, multilingual voice services (Owner: **Sudhiksha**)
 - `feature/frontend` — React + Vite UI, components, pages, services (Owner: **Lavanya**)
-- `feature/communication` — WhatsApp & telephony integrations (Owner: **Keerthi**)
+- `feature/communication` — WhatsApp & telephony integrations (Owner: **Keerthi
 - `feature/helpdesk` — FAQ data management, helpdesk escalation, admin dashboard (Owner: **Samatha**)
 
 ## Step-by-Step Workflow
