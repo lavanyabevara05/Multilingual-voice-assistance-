@@ -21,6 +21,11 @@ export async function fetchFaqs({ category, language, q } = {}) {
   return response.data;
 }
 
+export async function createFaq(payload) {
+  const response = await api.post('/faqs', payload);
+  return response.data;
+}
+
 export async function fetchEmergencyContacts() {
   const response = await api.get('/emergency');
   return response.data;

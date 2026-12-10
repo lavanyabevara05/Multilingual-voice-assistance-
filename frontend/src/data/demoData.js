@@ -1,0 +1,350 @@
+export const EXAMPLE_QUESTIONS = {
+  en: [
+    'Where are the bathing ghats?',
+    'Where can I find medical help?',
+    'Where is the nearest drinking water facility?',
+    'How can I reach the bus station?',
+    'Where are the parking facilities?',
+  ],
+  te: [
+    'స్నాన ఘాట్లు ఎక్కడ ఉన్నాయి?',
+    'వైద్య సహాయం ఎక్కడ దొరుకుతుంది?',
+    'సమీప తాగునీటి కేంద్రం ఎక్కడ ఉంది?',
+    'బస్ స్టేషన్‌కు ఎలా చేరుకోవాలి?',
+    'పార్కింగ్ సదుపాయాలు ఎక్కడ ఉన్నాయి?',
+  ],
+  hi: [
+    'स्नान घाट कहाँ हैं?',
+    'मुझे चिकित्सा सहायता कहाँ मिल सकती है?',
+    'सबसे नज़दीकी पीने के पानी की सुविधा कहाँ है?',
+    'बस स्टेशन तक कैसे पहुँचें?',
+    'पार्किंग की सुविधाएँ कहाँ हैं?',
+  ],
+};
+
+export const DEMO_AI_RESPONSES = [
+  {
+    keywords: ['ghat', 'bath', 'snan', 'bathing', 'స్నాన', 'ఘాట్', 'स्नान', 'घाट'],
+    category: 'Bathing Ghats',
+    replies: {
+      en: 'DEMO RESPONSE: Designated Godavari Pushkaralu 2027 bathing ghat sectors, barricade safety lines, and changing-room zones will be published from official festival maps once notified. Look for directional signage and volunteer desks along the riverfront approach roads.',
+      te: 'డెమో సమాధానం: గోదావరి పుష్కరాలు 2027 అధికారిక స్నాన ఘాట్ల వివరాలు, భద్రతా బారికేడ్లు మరియు దుస్తులు మార్చుకునే గదుల సమాచారం ప్రభుత్వ ప్రకటన తర్వాత అప్‌డేట్ చేయబడుతుంది. నదీ తీర మార్గాల్లో ఉన్న సూచిక బోర్డులు మరియు వాలంటీర్ డెస్క్‌లను అనుసరించండి.',
+      hi: 'डेमो उत्तर: गोदावरी पुष्करालु 2027 के आधिकारिक स्नान घाट सेक्टर, सुरक्षा बैरिकेड और कपड़ा बदलने के कक्षों की जानकारी सरकारी अधिसूचना के बाद अपडेट की जाएगी। नदी तट के मार्गों पर लगे संकेतक और स्वयंसेवक डेस्क देखें।',
+    },
+  },
+  {
+    keywords: ['medical', 'doctor', 'hospital', 'ambulance', 'health', 'aid', 'వైద్య', 'ఆసుపత్రి', 'चिकित्सा', 'अस्पताल', 'डॉक्टर'],
+    category: 'Medical Facilities',
+    replies: {
+      en: 'DEMO RESPONSE: First-aid booths, mobile ambulances, and 24x7 medical camps will be stationed near major ghat zones and transit hubs. Official 2027 emergency helpline numbers are currently marked as placeholders pending verification. For immediate help at any ghat, contact the nearest uniformed volunteer or Help Centre.',
+      te: 'డెమో సమాధానం: ప్రధాన ఘాట్లు మరియు రవాణా కేంద్రాల వద్ద ప్రథమ చికిత్స బూత్‌లు, అంబులెన్సులు మరియు 24x7 వైద్య శిబిరాలు ఏర్పాటు చేయబడతాయి. అధికారిక 2027 అత్యవసర నంబర్లు ప్రస్తుతం ధృవీకరణలో ఉన్నాయి. తక్షణ సహాయం కోసం సమీప వాలంటీర్ లేదా సహాయ కేంద్రాన్ని సంప్రదించండి.',
+      hi: 'डेमो उत्तर: प्रमुख घाट क्षेत्रों और परिवहन केंद्रों के पास प्राथमिक उपचार बूथ, एम्बुलेंस और 24x7 चिकित्सा शिविर स्थापित किए जाएँगे। आधिकारिक 2027 हेल्पलाइन नंबर अभी सत्यापन के अधीन हैं। तुरंत सहायता के लिए नज़दीकी स्वयंसेवक या सहायता केंद्र से संपर्क करें।',
+    },
+  },
+  {
+    keywords: ['water', 'drink', 'thirsty', 'నీరు', 'తాగునీరు', 'पानी', 'पीने'],
+    category: 'Drinking Water',
+    replies: {
+      en: 'DEMO RESPONSE: Free filtered drinking water kiosks and ORS hydration points are planned along every ghat approach corridor, queue complex, and shuttle drop-off point. Exact 2027 sector kiosk pins will be synced once verified.',
+      te: 'డెమో సమాధానం: ప్రతి ఘాట్ మార్గం, క్యూ లైన్లు మరియు షటిల్ డ్రాప్-ఆఫ్ పాయింట్ల వద్ద ఉచిత శుద్ధి చేసిన తాగునీరు మరియు ORS కేంద్రాలు అందుబాటులో ఉంటాయి. ఖచ్చితమైన 2027 స్థానాలు ధృవీకరణ తర్వాత జోడించబడతాయి.',
+      hi: 'डेमो उत्तर: प्रत्येक घाट मार्ग, कतार क्षेत्र और शटल स्टॉप पर निःशुल्क स्वच्छ पेयजल और ORS केंद्र उपलब्ध कराए जाएँगे। सटीक 2027 स्थान प्रमाणित होने के बाद मैप में जोड़े जाएँगे।',
+    },
+  },
+  {
+    keywords: ['bus', 'station', 'train', 'transport', 'shuttle', 'auto', 'reach', 'బస్', 'రవాణా', 'बस', 'स्टेशन', 'कैसे'],
+    category: 'Transportation',
+    replies: {
+      en: 'DEMO RESPONSE: Dedicated festival shuttle buses, railway station feeder routes, and elderly/differently-abled e-cart corridors will operate between designated parking zones and ghat entry gates. Official 2027 route numbers and frequency schedules will be updated once announced.',
+      te: 'డెమో సమాధానం: పార్కింగ్ జోన్లు మరియు ఘాట్ ప్రవేశ ద్వారాల మధ్య ప్రత్యేక పుష్కర షటిల్ బస్సులు, రైల్వే స్టేషన్ ఫీడర్ బస్సులు మరియు వృద్ధుల కోసం ఈ-కార్ట్ సేవలు నడపబడతాయి. అధికారిక 2027 రూట్ వివరాలు ప్రకటించిన తర్వాత అప్‌డేట్ అవుతాయి.',
+      hi: 'डेमो उत्तर: निर्धारित पार्किंग क्षेत्रों और घाट प्रवेश द्वारों के बीच विशेष शटल बसें, रेलवे स्टेशन फीडर सेवाएँ और बुजुर्गों के लिए ई-कार्ट चलेंगी। आधिकारिक 2027 रूट और समय-सारिणी घोषणा के बाद अपडेट की जाएगी।',
+    },
+  },
+  {
+    keywords: ['parking', 'car', 'bike', 'vehicle', 'పార్కింగ్', 'వాహన', 'पार्किंग', 'वाहन'],
+    category: 'Parking Facilities',
+    replies: {
+      en: 'DEMO RESPONSE: Multi-zone vehicle parking areas for two-wheelers, cars, and pilgrim buses are planned on outer ring approach roads with shuttle connections to the ghats. Official 2027 parking zone names and capacity status will be published here once confirmed.',
+      te: 'డెమో సమాధానం: ద్విచక్ర వాహనాలు, కార్లు మరియు యాత్రికుల బస్సుల కోసం ఘాట్లకు షటిల్ సదుపాయంతో బాహ్య రహదారుల వద్ద పార్కింగ్ జోన్లు ఏర్పాటు చేయబడతాయి. అధికారిక 2027 పార్కింగ్ వివరాలు ధృవీకరణ తర్వాత ప్రచురించబడతాయి.',
+      hi: 'डेमो उत्तर: दोपहिया वाहनों, कारों और तीर्थयात्री बसों के लिए मुख्य मार्गों के बाहर पार्किंग क्षेत्र बनाए जाएँगे, जहाँ से घाटों तक शटल सेवा रहेगी। आधिकारिक 2027 पार्किंग ज़ोन नाम पुष्टि के बाद जारी होंगे।',
+    },
+  },
+  {
+    keywords: ['toilet', 'washroom', 'restroom', 'sanitation', 'మరుగుదొడ్', 'శౌచాలయ', 'शौचालय'],
+    category: 'Toilets',
+    replies: {
+      en: 'DEMO RESPONSE: Mobile and permanent sanitation blocks, including wheelchair-accessible toilets and women-only facilities, will be placed near ghat corridors, parking lots, and rest shelters.',
+      te: 'డెమో సమాధానం: ఘాట్ మార్గాలు, పార్కింగ్ స్థలాలు మరియు విశ్రాంతి షెడ్ల వద్ద మహిళలకు ప్రత్యేకమైన మరియు దివ్యాంగులకు అనుకూలమైన మరుగుదొడ్లు అందుబాటులో ఉంటాయి.',
+      hi: 'डेमो उत्तर: घाट मार्गों, पार्किंग स्थलों और विश्राम आश्रयों के पास महिलाओं और दिव्यांगजनों के अनुकूल स्वच्छ शौचालय ब्लॉक उपलब्ध रहेंगे।',
+    },
+  },
+  {
+    keywords: ['food', 'annadanam', 'eat', 'meal', 'భోజనం', 'అన్నదానం', 'भोजन', 'खाना', 'अन्नदानम'],
+    category: 'Food Facilities',
+    replies: {
+      en: 'DEMO RESPONSE: Hygienic Annadanam counters and authorized pilgrim food courts will operate near major holding areas and temple corridors. Official 2027 timings and locations are pending confirmation.',
+      te: 'డెమో సమాధానం: ప్రధాన యాత్రికుల విశ్రాంతి ప్రాంతాలు మరియు ఆలయ మార్గాల వద్ద పరిశుభ్రమైన అన్నదానం కేంద్రాలు మరియు ఆహార కౌంటర్లు ఉంటాయి.',
+      hi: 'डेमो उत्तर: प्रमुख यात्री विश्राम क्षेत्रों और मंदिर मार्गों के पास स्वच्छ अन्नदानम और भोजन केंद्र संचालित किए जाएँगे।',
+    },
+  },
+  {
+    keywords: ['help', 'lost', 'found', 'centre', 'center', 'desk', 'సహాయ', 'తప్పిపో', 'सहायता', 'खोया', 'हेल्प'],
+    category: 'Help Centres',
+    replies: {
+      en: 'DEMO RESPONSE: Pushkara Mitra Help Centres and Lost & Found desks with multilingual volunteers will assist pilgrims at key ghats and transit gates. You can also escalate any unanswered question directly to our Human Helpdesk below.',
+      te: 'డెమో సమాధానం: ప్రధాన ఘాట్లు మరియు ప్రవేశ ద్వారాల వద్ద బహుభాషా వాలంటీర్లతో పుష్కర మిత్ర సహాయ కేంద్రాలు మరియు తప్పిపోయిన వారి డెస్క్‌లు ఉంటాయి.',
+      hi: 'डेमो उत्तर: प्रमुख घाटों और प्रवेश द्वारों पर बहुभाषी स्वयंसेवकों के साथ पुष्कर मित्र सहायता केंद्र और खोया-पाया डेस्क उपलब्ध रहेंगे।',
+    },
+  },
+];
+
+export const PILGRIM_FACILITIES = [
+  {
+    id: 'ghats',
+    iconName: 'Waves',
+    accent: 'saffron',
+    title: { en: 'Bathing Ghats', te: 'స్నాన ఘాట్లు', hi: 'स्नान घाट' },
+    shortDesc: {
+      en: 'Safe riverfront ghat access, barricade guidance, changing rooms, and elder-friendly ramps.',
+      te: 'సురక్షిత నదీ స్నాన ఘాట్లు, బారికేడ్లు, దుస్తులు మార్చుకునే గదులు మరియు వృద్ధుల కోసం ర్యాంప్‌లు.',
+      hi: 'सुरक्षित नदी स्नान घाट, बैरिकेड मार्गदर्शन, वस्त्र परिवर्तन कक्ष और बुजुर्गों के लिए रैंप।',
+    },
+    details: {
+      en: 'Placeholder Guidance (Demo): Riverfront ghats will feature depth-safety barriers, trained river-safety teams, slip-resistant steps, and separate changing enclosures. Official 2027 ghat sector names and timings will be loaded after government notification.',
+      te: 'డెమో మార్గదర్శిని: నదీ ఘాట్ల వద్ద లోతు భద్రతా బారికేడ్లు, రక్షణ బృందాలు మరియు ప్రత్యేక దుస్తులు మార్చుకునే గదులు ఉంటాయి. అధికారిక 2027 ఘాట్ పేర్లు ప్రభుత్వ ప్రకటన తర్వాత పొందుపరచబడతాయి.',
+      hi: 'डेमो मार्गदर्शन: घाटों पर गहराई सुरक्षा बैरिकेड, जल-सुरक्षा दल और अलग वस्त्र परिवर्तन कक्ष रहेंगे। आधिकारिक 2027 घाट सेक्टर नाम सरकारी सूचना के बाद जोड़े जाएँगे।',
+    },
+    accessibility: 'Priority entry lanes & handrails planned for senior citizens.',
+    statusBadge: 'DEMO DATA • Awaiting Official 2027 Ghat List',
+  },
+  {
+    id: 'medical',
+    iconName: 'HeartPulse',
+    accent: 'rose',
+    title: { en: 'Medical Facilities', te: 'వైద్య సదుపాయాలు', hi: 'चिकित्सा सुविधाएँ' },
+    shortDesc: {
+      en: 'First-aid booths, mobile ambulances, ORS stations, and 24x7 emergency medical camps.',
+      te: 'ప్రథమ చికిత్స కేంద్రాలు, అంబులెన్సులు, ORS కేంద్రాలు మరియు 24x7 వైద్య శిబిరాలు.',
+      hi: 'प्राथमिक उपचार बूथ, एम्बुलेंस, ORS केंद्र और 24x7 आपातकालीन चिकित्सा शिविर।',
+    },
+    details: {
+      en: 'Placeholder Guidance (Demo): Medical aid stations equipped for heat exhaustion, minor injuries, and chronic care support will be placed near ghat corridors. Official 2027 ambulance & hospital numbers are placeholders pending verification.',
+      te: 'డెమో మార్గదర్శిని: వడదెబ్బ, చిన్న గాయాలు మరియు అత్యవసర చికిత్స కోసం ఘాట్ల వద్ద వైద్య శిబిరాలు ఉంటాయి. అధికారిక అత్యవసర నంబర్లు ధృవీకరణలో ఉన్నాయి.',
+      hi: 'डेमो मार्गदर्शन: लू, प्राथमिक उपचार और आपातकालीन देखभाल के लिए घाट मार्गों के पास चिकित्सा शिविर रहेंगे। आधिकारिक हेल्पलाइन नंबर सत्यापन के अधीन हैं।',
+    },
+    accessibility: 'Wheelchair stretchers & priority medical triage.',
+    statusBadge: 'DEMO DATA • Emergency Numbers Pending',
+  },
+  {
+    id: 'transport',
+    iconName: 'Bus',
+    accent: 'godavari',
+    title: { en: 'Transportation', te: 'రవాణా సౌకర్యం', hi: 'परिवहन सुविधा' },
+    shortDesc: {
+      en: 'Festival shuttle buses, railway & bus station feeder corridors, and e-carts for elders.',
+      te: 'ప్రత్యేక షటిల్ బస్సులు, రైల్వే & బస్ స్టేషన్ ఫీడర్ సేవలు మరియు వృద్ధులకు ఈ-కార్ట్లు.',
+      hi: 'उत्सव शटल बसें, रेलवे व बस स्टेशन फीडर सेवाएँ और बुजुर्गों के लिए ई-कार्ट।',
+    },
+    details: {
+      en: 'Placeholder Guidance (Demo): Dedicated shuttle loops will connect railway stations, central bus stands, and outer holding parks to ghat drop-off zones. Specific 2027 route maps will be published once finalized.',
+      te: 'డెమో మార్గదర్శిని: రైల్వే స్టేషన్లు, బస్టాండ్లు మరియు పార్కింగ్ ప్రాంతాల నుండి ఘాట్లకు ప్రత్యేక షటిల్ బస్సులు నడపబడతాయి.',
+      hi: 'डेमो मार्गदर्शन: रेलवे स्टेशनों, बस अड्डों और पार्किंग स्थलों से घाटों तक विशेष शटल बसें संचालित की जाएँगी।',
+    },
+    accessibility: 'Battery-operated e-carts prioritized for elderly & disabled pilgrims.',
+    statusBadge: 'DEMO DATA • Routes Pending Confirmation',
+  },
+  {
+    id: 'parking',
+    iconName: 'Car',
+    accent: 'amber',
+    title: { en: 'Parking Facilities', te: 'పార్కింగ్ సదుపాయాలు', hi: 'पार्किंग सुविधाएँ' },
+    shortDesc: {
+      en: 'Designated zones for buses, cars, and two-wheelers connected via ghat shuttles.',
+      te: 'బస్సులు, కార్లు మరియు ద్విచక్ర వాహనాల కోసం ప్రత్యేక పార్కింగ్ మరియు షటిల్ సేవలు.',
+      hi: 'बसों, कारों और दोपहिया वाहनों के लिए शटल से जुड़े पार्किंग क्षेत्र।',
+    },
+    details: {
+      en: 'Placeholder Guidance (Demo): Outer approach parking lots reduce congestion near the riverfront. Pilgrims are advised to note their parking zone code before boarding ghat shuttles.',
+      te: 'డెమో మార్గదర్శిని: నదీ తీరంలో రద్దీని తగ్గించడానికి బాహ్య రహదారుల వద్ద పార్కింగ్ జోన్లు ఏర్పాటు చేయబడతాయి.',
+      hi: 'डेमो मार्गदर्शन: नदी क्षेत्र में भीड़ कम करने के लिए बाहरी मार्गों पर पार्किंग ज़ोन निर्धारित किए जाएँगे।',
+    },
+    accessibility: 'Shuttle boarding bays with shaded seating.',
+    statusBadge: 'DEMO DATA • Zone Maps Pending',
+  },
+  {
+    id: 'food',
+    iconName: 'Utensils',
+    accent: 'saffron',
+    title: { en: 'Food Facilities', te: 'భోజన సదుపాయాలు', hi: 'भोजन सुविधाएँ' },
+    shortDesc: {
+      en: 'Hygienic Annadanam counters, regulated pilgrim food courts, and shaded dining halls.',
+      te: 'పరిశుభ్రమైన అన్నదానం కేంద్రాలు, యాత్రికుల ఫుడ్ కోర్టులు మరియు నీడ గల భోజనశాలలు.',
+      hi: 'स्वच्छ अन्नदानम केंद्र, प्रमाणित भोजन स्टॉल और छायादार भोजन कक्ष।',
+    },
+    details: {
+      en: 'Placeholder Guidance (Demo): Free Annadanam distribution centres and inspected refreshment stalls will operate near pilgrim holding complexes and major temple roads.',
+      te: 'డెమో మార్గదర్శిని: యాత్రికుల విశ్రాంతి ప్రాంగణాలు మరియు ఆలయ మార్గాల వద్ద ఉచిత అన్నదానం మరియు అల్పాహార కేంద్రాలు ఉంటాయి.',
+      hi: 'डेमो मार्गदर्शन: तीर्थयात्री विश्राम परिसरों और मंदिर मार्गों के पास निःशुल्क अन्नदानम और जलपान केंद्र उपलब्ध रहेंगे।',
+    },
+    accessibility: 'Seated dining zones for senior citizens and families.',
+    statusBadge: 'DEMO DATA • Timings Pending',
+  },
+  {
+    id: 'water',
+    iconName: 'Droplets',
+    accent: 'deepteal',
+    title: { en: 'Drinking Water', te: 'తాగునీటి సౌకర్యం', hi: 'पीने का पानी' },
+    shortDesc: {
+      en: 'Free purified drinking water kiosks, water tankers, and hydration booths along all routes.',
+      te: 'అన్ని మార్గాల్లో ఉచిత శుద్ధి చేసిన తాగునీటి కేంద్రాలు మరియు హైడ్రేషన్ బూత్‌లు.',
+      hi: 'सभी मार्गों पर निःशुल्क स्वच्छ पेयजल कियोस्क और हाइड्रेशन बूथ।',
+    },
+    details: {
+      en: 'Placeholder Guidance (Demo): Chilled and filtered drinking water stations will be positioned every few hundred meters along queue lines, ghat approaches, and transit parks.',
+      te: 'డెమో మార్గదర్శిని: క్యూ లైన్లు, ఘాట్ మార్గాలు మరియు పార్కింగ్ ప్రదేశాల్లో ప్రతి కొద్ది దూరానికి శుద్ధి చేసిన తాగునీటి కేంద్రాలు ఉంటాయి.',
+      hi: 'डेमो मार्गदर्शन: कतार मार्गों, घाट रास्तों और पार्किंग परिसरों में नियमित दूरी पर स्वच्छ पेयजल केंद्र स्थापित किए जाएँगे।',
+    },
+    accessibility: 'Low-height taps available for wheelchair users & children.',
+    statusBadge: 'DEMO DATA • Kiosk Map Pending',
+  },
+  {
+    id: 'toilets',
+    iconName: 'Bath',
+    accent: 'deepteal',
+    title: { en: 'Toilets', te: 'మరుగుదొడ్లు', hi: 'शौचालय' },
+    shortDesc: {
+      en: 'Clean sanitation blocks, mobile bio-toilets, and accessible washrooms across sectors.',
+      te: 'అన్ని సెక్టార్లలో శుభ్రమైన మరుగుదొడ్లు, మొబైల్ బయో-టాయిలెట్లు మరియు దివ్యాంగుల వసతులు.',
+      hi: 'सभी सेक्टरों में स्वच्छ शौचालय ब्लॉक, मोबाइल बायो-टॉयलेट और दिव्यांगजन सुविधाएँ।',
+    },
+    details: {
+      en: 'Placeholder Guidance (Demo): Dedicated sanitation crews maintain bio-toilets and permanent washroom complexes near every bathing sector, parking zone, and rest shed.',
+      te: 'డెమో మార్గదర్శిని: ప్రతి స్నాన సెక్టార్, పార్కింగ్ మరియు విశ్రాంతి షెడ్ల వద్ద నిరంతర శుభ్రత సిబ్బందితో మరుగుదొడ్లు ఉంటాయి.',
+      hi: 'डेमो मार्गदर्शन: प्रत्येक स्नान सेक्टर, पार्किंग और विश्राम स्थल के पास नियमित सफाई व्यवस्था के साथ शौचालय उपलब्ध रहेंगे।',
+    },
+    accessibility: 'Grab bars & wide doors in accessible sanitation units.',
+    statusBadge: 'DEMO DATA • Sector Locations Pending',
+  },
+  {
+    id: 'helpcentres',
+    iconName: 'LifeBuoy',
+    accent: 'godavari',
+    title: { en: 'Help Centres', te: 'సహాయ కేంద్రాలు', hi: 'सहायता केंद्र' },
+    shortDesc: {
+      en: 'May I Help You booths, Lost & Found desks, and multilingual volunteer assistance.',
+      te: 'మే ఐ హెల్ప్ యూ బూత్‌లు, తప్పిపోయిన వారి విభాగం మరియు బహుభాషా వాలంటీర్లు.',
+      hi: 'मे आई हेल्प यू बूथ, खोया-पाया डेस्क और बहुभाषी स्वयंसेवक सहायता।',
+    },
+    details: {
+      en: 'Placeholder Guidance (Demo): Pushkara Mitra volunteer booths provide spoken guidance, lost-person coordination, wheelchair loans, and escalation to the Human Helpdesk.',
+      te: 'డెమో మార్గదర్శిని: పుష్కర మిత్ర వాలంటీర్ బూత్‌లు బహుభాషా మార్గదర్శకత్వం, తప్పిపోయిన వారి సమన్వయం మరియు వీల్‌చైర్ సహాయం అందిస్తాయి.',
+      hi: 'डेमो मार्गदर्शन: पुष्कर मित्र स्वयंसेवक बूथ बहुभाषी मार्गदर्शन, खोया-पाया समन्वय और व्हीलचेयर सहायता प्रदान करेंगे।',
+    },
+    accessibility: 'Multilingual volunteers in Telugu, Hindi, and English.',
+    statusBadge: 'DEMO DATA • Booth Map Pending',
+  },
+];
+
+export const INITIAL_HELPDESK_REQUESTS = [
+  {
+    id: 'PM-1042',
+    pilgrimName: 'Smt. Lakshmi Devi',
+    question: 'Are wheelchairs or battery e-carts available near the main ghat approach for my 78-year-old mother?',
+    category: 'Accessibility & Transport',
+    language: 'Telugu',
+    channel: 'Phone Call',
+    status: 'Pending',
+    timestamp: 'Today, 09:42 AM',
+    response: '',
+    needsHuman: true,
+  },
+  {
+    id: 'PM-1041',
+    pilgrimName: 'Ramesh Kulkarni',
+    question: 'Which parking zone should pilgrim buses from Nagpur use during early morning hours?',
+    category: 'Parking Facilities',
+    language: 'Hindi',
+    channel: 'WhatsApp',
+    status: 'Unanswered',
+    timestamp: 'Today, 09:18 AM',
+    response: '',
+    needsHuman: true,
+  },
+  {
+    id: 'PM-1040',
+    pilgrimName: 'Anitha Rao',
+    question: 'Where is the nearest medical camp and ORS counter near the southern ghat entrance?',
+    category: 'Medical Facilities',
+    language: 'English',
+    channel: 'Website',
+    status: 'Resolved',
+    timestamp: 'Today, 08:55 AM',
+    response: 'Shared demo medical camp corridor guidance and advised visiting the nearest Help Centre for verified 2027 booth numbers.',
+    needsHuman: false,
+  },
+  {
+    id: 'PM-1039',
+    pilgrimName: 'Venkata Subbaiah',
+    question: 'Is there a Lost & Found desk where we can register a missing senior family member?',
+    category: 'Help Centres',
+    language: 'Telugu',
+    channel: 'WhatsApp',
+    status: 'In Progress',
+    timestamp: 'Today, 08:30 AM',
+    response: 'Volunteer coordinator alerted; checking nearest Help Centre desk protocol.',
+    needsHuman: true,
+  },
+  {
+    id: 'PM-1038',
+    pilgrimName: 'Sunita Sharma',
+    question: 'What are the verified muhurtam bathing timings for the first day of Pushkaralu 2027?',
+    category: 'Bathing Ghats',
+    language: 'Hindi',
+    channel: 'Website',
+    status: 'Unanswered',
+    timestamp: 'Today, 08:05 AM',
+    response: '',
+    needsHuman: true,
+  },
+  {
+    id: 'PM-1037',
+    pilgrimName: 'Prakash Nair',
+    question: 'Are drinking water kiosks and clean washrooms available along the shuttle boarding line?',
+    category: 'Drinking Water & Toilets',
+    language: 'English',
+    channel: 'Website',
+    status: 'Resolved',
+    timestamp: 'Yesterday, 06:40 PM',
+    response: 'Confirmed planned water kiosks and sanitation blocks at shuttle boarding bays (Demo Data).',
+    needsHuman: false,
+  },
+];
+
+export const INITIAL_VERIFIED_INFO = [
+  {
+    id: 'info-1',
+    title: 'Bathing Ghat Safety Guidelines (Demo)',
+    category: 'Bathing Ghats',
+    language: 'English / తెలుగు / हिन्दी',
+    content:
+      'Stay within marked river safety barricades, hold handrails on wet steps, and follow river-safety volunteer announcements.',
+    status: 'Demo Placeholder',
+  },
+  {
+    id: 'info-2',
+    title: 'Elderly Pilgrim Shuttle & E-Cart Policy (Demo)',
+    category: 'Transportation',
+    language: 'English / తెలుగు',
+    content:
+      'Priority shuttle boarding and battery-operated e-carts are reserved for senior citizens, pregnant women, and differently-abled visitors.',
+    status: 'Demo Placeholder',
+  },
+  {
+    id: 'info-3',
+    title: 'Official 2027 Dates & Helpline Verification Notice',
+    category: 'General Advisory',
+    language: 'All Languages',
+    content:
+      'Official Godavari Pushkaralu 2027 dates, ghat schedules, and toll-free helpline numbers will be published only after government notification.',
+    status: 'Awaiting Official Release',
+  },
+];

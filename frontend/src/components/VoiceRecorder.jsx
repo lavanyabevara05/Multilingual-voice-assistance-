@@ -18,33 +18,41 @@ export default function VoiceRecorder({ language = 'en', onTranscript, disabled 
   if (!isSupported) {
     return (
       <div
-        className="inline-flex items-center gap-1.5 rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-xs text-amber-800"
+        className="inline-flex items-center gap-2 rounded-xl border border-amber-200 bg-amber-50 px-3 py-2 text-xs font-medium text-amber-800"
         title="Browser Web Speech API is unavailable. Please type your question."
       >
-        <MicOff className="h-4 w-4 shrink-0" />
-        <span>Voice input unavailable in this browser</span>
+        <MicOff className="h-4 w-4 shrink-0 text-amber-600" />
+        <span>Voice unsupported — type below</span>
       </div>
     );
   }
 
   return (
-    <div className="flex flex-col items-start gap-1">
+    <div className="flex flex-col items-start gap-1.5">
       <button
         type="button"
         onClick={handleToggle}
         disabled={disabled}
-        className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium transition-colors disabled:opacity-50 ${
+        className={`relative inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition-all duration-200 disabled:opacity-50 ${
           isListening
-            ? 'bg-red-600 text-white hover:bg-red-700'
-            : 'border border-slate-300 bg-white text-slate-700 hover:bg-slate-50'
+            ? 'bg-red-600 text-white shadow-md hover:bg-red-700'
+            : 'border border-deepteal-200 bg-deepteal-50 text-deepteal-800 hover:border-deepteal-300 hover:bg-deepteal-100'
         }`}
         aria-label={isListening ? 'Stop voice recording' : 'Start voice recording'}
       >
-        {isListening ? <MicOff className="h-4 w-4" /> : <Mic className="h-4 w-4 text-godavari-700" />}
-        <span>{isListening ? 'Listening...' : 'Speak'}</span>
+        {isListening && (
+          <span
+            className="animate-pulse-ring absolute inset-0 rounded-xl bg-red-500/40"
+            aria-hidden="true"
+          />
+        )}
+        <span className="relative flex items-center gap-2">
+          {isListening ? <MicOff className="h-4 w-4" /> : <Mic className="h-4 w-4" />}
+          <span>{isListening ? 'Stop Listening' : 'Speak'}</span>
+        </span>
       </button>
       {error && (
-        <p className="flex items-center gap-1 text-xs text-amber-700">
+        <p className="flex items-center gap-1.5 text-xs text-amber-700">
           <AlertCircle className="h-3.5 w-3.5 shrink-0" />
           <span>{error}</span>
         </p>
